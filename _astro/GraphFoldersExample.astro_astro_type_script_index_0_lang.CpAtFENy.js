@@ -1,0 +1,1 @@
+import{n as e}from"./graph-example-viz.CN3DFl22.js";var t=class extends HTMLElement{connectedCallback(){e(this)}};customElements.get(`graph-folders-example`)||customElements.define(`graph-folders-example`,t);
